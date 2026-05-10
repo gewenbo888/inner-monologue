@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Inner Monologue · 心声" }],
     title: "Inner Monologue — What everyone secretly thought",
     description:
       "Describe a social moment. AI reveals the unspoken thoughts of every person in the room.",
@@ -33,6 +34,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Inner Monologue · 心声",
     description: "What everyone secretly thought during this moment.",
